@@ -27,79 +27,79 @@
 
 	``WorkItem=plan``
 
-`DO-178 Bölüm 11.1 `  Plan for Software Aspects of Certification
+Plan for Software Aspects of Certification (PSAC) `DO-178 Bölüm 11.1 `  
 
-`DO-178 Bölüm 11.2 ` Software Development Plan
+Software Development Plan (SDP) `DO-178 Bölüm 11.2 ` 
 
-`DO-178 Bölüm 11.3 `Software Verification Plan
+Software Verification Plan (SVP) `DO-178 Bölüm 11.3 `
 
-`DO-178 Bölüm 11.4 `Software Configuration Management Plan
+Software Configuration Management Plan (SCMP) `DO-178 Bölüm 11.4 `
 
-`DO-178 Bölüm 11.5 ` Software Quality Assurance Plan
+Software Quality Assurance Plan (SQAP) `DO-178 Bölüm 11.5 ` 
 
 ``Ek planlar olursa eklenebilir``
 
 ***
 	``WorkItem=standart``
 
-`DO-178 Bölüm 11.6 ` Software Requirement Standard
+Software Requirement Standard `DO-178 Bölüm 11.6 ` 
 
-`DO-178 Bölüm 11.7 ` Software Design Standard
+Software Design Standard `DO-178 Bölüm 11.7 ` 
 
-`DO-178 Bölüm 11.8 ` Software Code Standard
+Software Code Standard `DO-178 Bölüm 11.8 ` 
 
 ``Ek standartlar olursa eklenebilir``
 
 ***
 	``WorkItem=highLevelRequirement, derivedHighLevelRequirement``
 
-`DO-178 Bölüm 11.9 ` Software Requirements Data (SRD)
+Software Requirements Data (SRD) `DO-178 Bölüm 11.9 `
 
 ***
 	``WorkItem=softwareArchitecture, lowLevelRequirement, derivedLowLevelRequirement``
 
-`DO-178 Bölüm 11.10 ` Design Description (SDD)
+Design Description (SDD) `DO-178 Bölüm 11.10 ` 
 
 ***
 	``WorkItem=sourceCode``
 
-`DO-178 Bölüm 11.11 ` Source Code (SC)
+Source Code (SC) `DO-178 Bölüm 11.11 ` 
 
 ***
 	``WorkItem=build``
 
-`DO-178 Bölüm 11.12 ` Executable Object Code (EOC)
+Executable Object Code (EOC) `DO-178 Bölüm 11.12 ` 
 
 ***
 	``WorkItem=reviewAnalysisProcedure, testCase, testProcedure``
 
-`DO-178 Bölüm 11.13 ` Software Verification Cases and Procedures (SVCP)
+Software Verification Cases and Procedures (SVCP) `DO-178 Bölüm 11.13 ` 
 
 ***
 	``WorkItem=softwareVerificationResults``
 
-`DO-178 Bölüm 11.14 ` Software Verification Results (SVR)
+Software Verification Results (SVR) `DO-178 Bölüm 11.14 ` 
 
-`DO-178 Bölüm 11.15 ` Software Life Cycle Environment Configuration Index 
+Software Life Cycle Environment Configuration Index (SECI) `DO-178 Bölüm 11.15 ` 
 
-`DO-178 Bölüm 11.16 ` Software Configuration Index
+Software Configuration Index (SCI) `DO-178 Bölüm 11.16 ` 
 
-`DO-178 Bölüm 11.17 ` Problem Reports
+Problem Reports (PR) `DO-178 Bölüm 11.17 ` 
 
-`DO-178 Bölüm 11.18 ` Software Configuration Management Records
+Software Configuration Management Records (SCMR) `DO-178 Bölüm 11.18 ` 
 
-`DO-178 Bölüm 11.19 ` Software Quality Assurance Records
+Software Quality Assurance Records (SQAR`DO-178 Bölüm 11.19 ` 
 
 `11.19.1 `Independence report 
 ***
 	``WorkItem=softwareAccomplishmentSummary``
 
-`DO-178 Bölüm 11.20 ` Software Accomplishment Summary
+Software Accomplishment Summary (SAS) `DO-178 Bölüm 11.20 ` 
 
 ***
 	``WorkItem=traceData (Live reports)``
 
-`DO-178 Bölüm 11.21 ` Trace Data
+Trace Data `DO-178 Bölüm 11.21 ` 
 
 `11.21.1 ` _Full Project Trace Data_
 
@@ -132,7 +132,7 @@
 `11.21.5.2 `softwareArchitecture, lowLevelRequirement, derivedRequirement <> testRunResults
 ***
 
-`DO-178 Bölüm 11.22 ` Parameter Data Item File
+Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 ` 
 
 ***
 
@@ -437,4 +437,7 @@
 >* Statistics
 >* Review checklist (filled)
 
-`2.2.7 `space:**Software Configuration Management** `DO-178 Bölüm 7`
+`2.2.7 `space:**Software Configuration Management**
+>document:SECI `DO-178 Bölüm 11.15 `
+>document:SCI `DO-178 Bölüm 11.16 `
+>documentPR `DO-178 Bölüm 11.16 `

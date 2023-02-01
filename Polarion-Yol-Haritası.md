@@ -9,7 +9,7 @@
 
 ### `1.3. `Aviyonik sistem proje grubu (Control Unit, Electric Machinery, Support, Test, )
 
-### `1.4. `Aviyonik bileşen(item) proje grubu (SW / HW / Sensor / Mechanic / Harness)
+### `1.4. `Aviyonik bileşen(item) proje grubu (SW / HW / Sensor / Mechanic / Electro-Mechanic / Harness)
 
 ### `1.5. `Aviyonik bileşen kabul stratejisi proje grubu ( Sertifikasyon / Kalifikasyon / Uyum Beyanı)
 #

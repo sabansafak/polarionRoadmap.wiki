@@ -1,1 +1,1 @@
-.
+![triple V akışı](https://github.com/sabansafak/polarionRoadmap/blob/main/figures/triple-V.png)

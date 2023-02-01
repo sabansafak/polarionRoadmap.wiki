@@ -196,6 +196,8 @@
 
 `2.2.3 ` space:Software Planning Review (SOI#1)
 
+``Önemli EASA CM–SWCEH–002 Bölüm 4.5.1.b Table 4-1` temel alınmıştır``
+
 > liveReport:Plan for Software Aspects of Certification `11.1 `
 * Responsibles
 * History
@@ -273,6 +275,7 @@
 `2.2.3.3 ` sub-space:Software Coding
 
 > `11.11 ` document:SC
+
 > `11.11 ` document:Software Loading Procedure
 >* sourceCode
 
@@ -284,7 +287,7 @@
 
 `2.2.4 ` space:Software Development Review (SOI#2)
 
-
+``Önemli EASA CM–SWCEH–002 Bölüm 4.5.2.b Table 4-2` temel alınmıştır``
 
 > liveReport:Software Requirements, Design, and Code Standards `11.6 `, `11.7 `, `11.8 `
 * Responsibles
@@ -348,7 +351,7 @@
 * Responsibles
 * History
 * Statistics
-* Pre-SOI#1 checklist (QA doldurur/görür)
+* Pre-SOI#2 checklist (QA doldurur/görür)
 
 > liveReport:Tool Qualification data, if applicable  `12.2.3`
 * Responsibles

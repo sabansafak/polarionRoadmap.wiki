@@ -53,34 +53,34 @@
 ***
 	``WorkItem=highLevelRequirement, derivedHighLevelRequirement``
 
-`11.9 ` Software Requirements Data
+`11.9 ` Software Requirements Data (SRD)
 
 ***
 	``WorkItem=softwareArchitecture, lowLevelRequirement, derivedLowLevelRequirement``
 
-`11.10 ` Design Description
+`11.10 ` Design Description (SDD)
 
 ***
 	``WorkItem=sourceCode``
 
-`11.11 ` Source Code
+`11.11 ` Source Code (SC)
 
 ***
 	``WorkItem=build``
 
-`11.12 ` Executable Object Code
+`11.12 ` Executable Object Code (EOC)
 
 ***
 	``WorkItem=reviewAnalysisProcedure, testCase, testProcedure``
 
-`11.13 ` Software Verification Cases and Procedures
+`11.13 ` Software Verification Cases and Procedures (SVCP)
 
 ***
 	``WorkItem=softwareVerificationResults``
 
-`11.14 ` Software Verification Results
+`11.14 ` Software Verification Results (SVR)
 
-`11.15 ` Software Life Cycle Environment Configuration Index
+`11.15 ` Software Life Cycle Environment Configuration Index 
 
 `11.16 ` Software Configuration Index
 
@@ -178,73 +178,73 @@
 
 `2.2.2 ` space:Software Planning
 
-> plan:PSAC
+> `11.1 ` plan:PSAC
 
-> plan:SDP
+> `11.2 ` plan:SDP
 
-> plan:SVP
+> `11.3 ` plan:SVP
 
-> plan:SCMP
+> `11.4 ` plan:SCMP
 
-> plan:SQAP
+> `11.5 ` plan:SQAP
 
-> standart:SRS
+> `11.6 ` standart:SRS
 
-> standart:SDS
+> `11.7 ` standart:SDS
 
-> standart:SCS
+> `11.8 ` standart:SCS
 
 `2.2.3 ` space:Software Planning Review (SOI#1)
 
-> liveReport:Plan for Software Aspects of Certification* 11.1
+> liveReport:Plan for Software Aspects of Certification `11.1 `
 * Responsibles
 * History
 * Statistics
 * Review checklist (filled)
 
-> liveReport:Software Development Plan* 11.2
+> liveReport:Software Development Plan `11.2 `
 * Responsibles
 * History
 * Statistics
 * Review checklist (filled)
 
-> liveReport:Software Verification Plan* 11.3
+> liveReport:Software Verification Plan `11.3 `
 * Responsibles
 * History
 * Statistics
 * Review checklist (filled)
 
-> liveReport:Software Configuration Management Plan* 11.4
+> liveReport:Software Configuration Management Plan `11.4 `
 * Responsibles
 * History
 * Statistics
 * Review checklist (filled)
 
-> liveReport:Software Quality Assurance Plan* 11.5
+> liveReport:Software Quality Assurance Plan `11.5 `
 * Responsibles
 * History
 * Statistics
 * Review checklist (filled)
 
-> liveReport:Software Requirements, Design, and Code Standards 11.6, 11.7, 11.8
+> liveReport:Software Requirements, Design, and Code Standards `11.6 `, `11.7 `, `11.8 `
 * Responsibles
 * History
 * Statistics
 * Review checklist (filled)
 
-> liveReport:Tool Qualification Plans, if applicable 12.2, 12.2.3.1
+> liveReport:Tool Qualification Plans, if applicable `12.2 `, `12.2.3.1`
 * Responsibles
 * History
 * Statistics
 * Review checklist (filled)
 
-> liveReport:Supplier Management Plan (may be merged with other planning documents) 15.2.2
+> liveReport:Supplier Management Plan (may be merged with other planning documents) `EASA CM–SWCEH–002 Bölüm 15.2.2`
 * Responsibles
 * History
 * Statistics
 * Review checklist (filled)
 
-> liveReport:Software Quality Assurance Records as applied to the planning activities 4.6, 11.19
+> liveReport:Software Quality Assurance Records as applied to the planning activities `4.6 `, `11.19 `
 * Responsibles
 * History
 * Statistics
@@ -252,4 +252,106 @@
 
 `2.2.3 ` space:Software Development
 
-> plan:PSAC
+`2.2.3.1 ` sub-space:Software Requirements
+
+> `11.9 ` document:SRD
+
+>* highLevelRequirement
+
+>* derivedhighLevelRequirement
+
+`2.2.3.2 ` sub-space:Software Design
+
+> `11.10 ` document:SDD
+
+>* softwareArchitecture
+
+>* lowLevelRequirement
+
+>* derivedLowLevelRequirement
+
+`2.2.3.3 ` sub-space:Software Coding
+
+> `11.11 ` document:SC
+> `11.11 ` document:Software Loading Procedure
+>* sourceCode
+
+`2.2.3.4 ` sub-space:Software Integration
+
+> `11.11 ` document:EOC
+
+>* build
+
+`2.2.4 ` space:Software Development Review (SOI#2)
+
+
+
+> liveReport:Software Requirements, Design, and Code Standards `11.6 `, `11.7 `, `11.8 `
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
+
+> liveReport:System Requirements allocated to the software    `2.1.1`, `11.21.2.1`
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
+
+> liveReport:Source Requirements Data  `11.19`
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
+
+> liveReport:Software Design Description   `11.10`
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
+
+> liveReport:Source Code and software loading procedure   `11.11`
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
+
+> liveReport:Software Verification Procedures (as applied to ED-12B / DO-178B,(Annex A, Tables A-3 through A-5) `6.3.1`, `6.3.2`, `6.3.3`, `6.3.4`, `11.13`
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
+
+> liveReport:Software Verification Results (as applied to ED-12B / DO-178B,(Annex A, Tables A-3 through A-5) `6.3.1`, `6.3.2`, `6.3.3`, `6.3.4`, `11.14`
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
+
+> liveReport:Software Life Cycle Environment Configuration Index (development environment aspects) `11.15 `
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
+
+> liveReport:Problem Reports  `11.17 `
+* Responsibles
+* History
+* Statistics
+
+> liveReport:Software Configuration Management Records  `11.18 `
+* Responsibles
+* History
+* Statistics
+
+> liveReport:Software Quality Assurance Records as applied to the planning activities `4.6 `, `11.19 `
+* Responsibles
+* History
+* Statistics
+* Pre-SOI#1 checklist (QA doldurur/görür)
+
+> liveReport:Tool Qualification data, if applicable  `12.2.3`
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)

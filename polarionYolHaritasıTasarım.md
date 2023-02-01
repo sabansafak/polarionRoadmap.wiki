@@ -15,11 +15,11 @@
 #
 ## 2. Sertifikasyon proje kabini (örn: TS/TS1400/SMKS/CU/SW/CERT)
 
-``Önemli DO178 kolaylığı sağlamak ilk hedef önerilir, kullanımı teşvik edecektir.``
+``Önemli: DO-178 akışı ile uyumlu yapı önerilir, bu yaklaşım takip edilebilirliği kolaylaştırır, kullanımı teşvik edecektir.``
 
 `2.1`Konfigürasyon indeksindeki tüm SDLC datanın boş taslak workItemleri oluşturulmalı. 
 
-``Önemli DO-178 sect 11’e göre gruplanabilir.``
+``Önemli: DO-178 sect 11’e göre gruplanabilir.``
 
 `DO-178 Bölüm 11`Software Life Cycle Data``
 
@@ -138,10 +138,10 @@
 
 ## 2.1. DO178 bölüm başlıklarına göre sol menu grupları
 
-``Önemli DO178 akış sırasına göre, aşaması gelmemiş bölümlerin prod. ortamında disable/hidden olması değerlendirilebilir.)``
+``Önemli: DO-178C akış sırasına göre, aşaması gelmemiş bölümlerin prod. ortamında disable/hidden olması değerlendirilebilir.`
 
 ### `2.1.1 ` space:**Software Planning** `DO-178 Bölüm 4`
-``Önemli  Polarionda V model planning ile farklıdır.``
+``Önemli:  Polarionda V model planning ile farklıdır.``
 
 ### `2.1.2 ` space:Software Planning Review (SOI#1)  `EASA CM–SWCEH–002 Bölüm 4.5.1` 
 
@@ -196,7 +196,7 @@
 
 `2.2.3 ` space:**Software Planning Review (SOI#1)**
 
-``Önemli EASA CM–SWCEH–002 Bölüm 4.5.1.b Table 4-1` temel alınmıştır``
+``Önemli: EASA CM–SWCEH–002 Bölüm 4.5.1.b Table 4-1` temel alınmıştır``
 
 > liveReport:Plan for Software Aspects of Certification `DO-178 Bölüm 11.1 `
 >* Responsibles
@@ -287,7 +287,7 @@
 
 `2.2.4 ` space:**Software Development Review (SOI#2)**
 
-``Önemli EASA CM–SWCEH–002 Bölüm 4.5.2.b Table 4-2` temel alınmıştır``
+``Önemli: EASA CM–SWCEH–002 Bölüm 4.5.2.b Table 4-2` temel alınmıştır``
 
 > liveReport:Software Requirements, Design, and Code Standards `DO-178 Bölüm 11.6 `, `DO-178 Bölüm 11.7 `, `DO-178 Bölüm 11.8 `
 >* Responsibles
@@ -371,7 +371,7 @@
 
 `2.2.6 ` space:**Software Verification Review (SOI#3)**
 
-``Önemli EASA CM–SWCEH–002 Bölüm 4.5.3.b Table 4-3` temel alınmıştır``
+``Önemli: EASA CM–SWCEH–002 Bölüm 4.5.3.b Table 4-3` temel alınmıştır``
 
 > liveReport:Source Requirements Data  `DO-178 Bölüm 11.9`
 >* Responsibles

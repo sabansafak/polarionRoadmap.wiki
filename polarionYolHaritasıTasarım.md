@@ -27,79 +27,79 @@
 
 	``WorkItem=plan``
 
-`11.1 `  Plan for Software Aspects of Certification
+`DO-178 Bölüm 11.1 `  Plan for Software Aspects of Certification
 
-`11.2 ` Software Development Plan
+`DO-178 Bölüm 11.2 ` Software Development Plan
 
-`11.3 `Software Verification Plan
+`DO-178 Bölüm 11.3 `Software Verification Plan
 
-`11.4 `Software Configuration Management Plan
+`DO-178 Bölüm 11.4 `Software Configuration Management Plan
 
-`11.5 ` Software Quality Assurance Plan
+`DO-178 Bölüm 11.5 ` Software Quality Assurance Plan
 
 ``Ek planlar olursa eklenebilir``
 
 ***
 	``WorkItem=standart``
 
-`11.6 ` Software Requirement Standard
+`DO-178 Bölüm 11.6 ` Software Requirement Standard
 
-`11.7 ` Software Design Standard
+`DO-178 Bölüm 11.7 ` Software Design Standard
 
-`11.8 ` Software Code Standard
+`DO-178 Bölüm 11.8 ` Software Code Standard
 
 ``Ek standartlar olursa eklenebilir``
 
 ***
 	``WorkItem=highLevelRequirement, derivedHighLevelRequirement``
 
-`11.9 ` Software Requirements Data (SRD)
+`DO-178 Bölüm 11.9 ` Software Requirements Data (SRD)
 
 ***
 	``WorkItem=softwareArchitecture, lowLevelRequirement, derivedLowLevelRequirement``
 
-`11.10 ` Design Description (SDD)
+`DO-178 Bölüm 11.10 ` Design Description (SDD)
 
 ***
 	``WorkItem=sourceCode``
 
-`11.11 ` Source Code (SC)
+`DO-178 Bölüm 11.11 ` Source Code (SC)
 
 ***
 	``WorkItem=build``
 
-`11.12 ` Executable Object Code (EOC)
+`DO-178 Bölüm 11.12 ` Executable Object Code (EOC)
 
 ***
 	``WorkItem=reviewAnalysisProcedure, testCase, testProcedure``
 
-`11.13 ` Software Verification Cases and Procedures (SVCP)
+`DO-178 Bölüm 11.13 ` Software Verification Cases and Procedures (SVCP)
 
 ***
 	``WorkItem=softwareVerificationResults``
 
-`11.14 ` Software Verification Results (SVR)
+`DO-178 Bölüm 11.14 ` Software Verification Results (SVR)
 
-`11.15 ` Software Life Cycle Environment Configuration Index 
+`DO-178 Bölüm 11.15 ` Software Life Cycle Environment Configuration Index 
 
-`11.16 ` Software Configuration Index
+`DO-178 Bölüm 11.16 ` Software Configuration Index
 
-`11.17 ` Problem Reports
+`DO-178 Bölüm 11.17 ` Problem Reports
 
-`11.18 ` Software Configuration Management Records
+`DO-178 Bölüm 11.18 ` Software Configuration Management Records
 
-`11.19 ` Software Quality Assurance Records
+`DO-178 Bölüm 11.19 ` Software Quality Assurance Records
 
 `11.19.1 `Independence report 
 ***
 	``WorkItem=softwareAccomplishmentSummary``
 
-`11.20 ` Software Accomplishment Summary
+`DO-178 Bölüm 11.20 ` Software Accomplishment Summary
 
 ***
 	``WorkItem=traceData (Live reports)``
 
-`11.21 ` Trace Data
+`DO-178 Bölüm 11.21 ` Trace Data
 
 `11.21.1 ` _Full Project Trace Data_
 
@@ -132,7 +132,7 @@
 `11.21.5.2 `softwareArchitecture, lowLevelRequirement, derivedRequirement <> testRunResults
 ***
 
-`11.22 ` Parameter Data Item File
+`DO-178 Bölüm 11.22 ` Parameter Data Item File
 
 ***
 
@@ -140,34 +140,34 @@
 
 ``Önemli DO178 akış sırasına göre, aşaması gelmemiş bölümlerin prod. ortamında disable/hidden olması değerlendirilebilir.)``
 
-### `2.1.1 ` space:`DO-178 Bölüm 4` **Software Planning** 
+### `2.1.1 ` space:**Software Planning** `DO-178 Bölüm 4`
 ``Önemli  Polarionda V model planning ile farklıdır.``
 
-### `2.1.2 ` space: `EASA CM–SWCEH–002 Bölüm 4.5.1` Software Planning Review (SOI#1)
+### `2.1.2 ` space:Software Planning Review (SOI#1)  `EASA CM–SWCEH–002 Bölüm 4.5.1` 
 
-### `2.1.3 ` space:`DO-178 Bölüm 5` **Software Development** 
+### `2.1.3 ` space:**Software Development** `DO-178 Bölüm 5` 
 
-### `2.1.3.1 ` sub-space:`DO-178 Bölüm 5.1` **Software Requirements** 
+### `2.1.3.1 ` sub-space:**Software Requirements** `DO-178 Bölüm 5.1` 
 
-### `2.1.3.2 ` sub-space:`DO-178 Bölüm 5.2` **Software Design** 
+### `2.1.3.2 ` sub-space:**Software Design** `DO-178 Bölüm 5.2` 
 
-### `2.1.3.3 ` sub-space:`DO-178 Bölüm 5.3` **Software Coding** 
+### `2.1.3.3 ` sub-space:**Software Coding** `DO-178 Bölüm 5.3`
 
-### `2.1.3.4 ` sub-space:`DO-178 Bölüm 5.4` **Software Integration** 
+### `2.1.3.4 ` sub-space:**Software Integration** `DO-178 Bölüm 5.4` 
 
-### `2.1.4 ` space:`EASA CM–SWCEH–002 Bölüm 4.5.2` Software Development Review (SOI#2)
+### `2.1.4 ` space:Software Development Review (SOI#2) `EASA CM–SWCEH–002 Bölüm 4.5.2` 
 
 ### `2.1.5 ` space:`DO-178 Bölüm 5` **Software Verification** 
 
-### `2.1.6 ` space:`EASA CM–SWCEH–002 Bölüm 4.5.3` Software Verification Review (SOI#3) 
+### `2.1.6 ` space:Software Verification Review (SOI#3) `EASA CM–SWCEH–002 Bölüm 4.5.3`
 
-### `2.1.7 ` space:`DO-178 Bölüm 7` **Software Configuration Management** 
+### `2.1.7 ` space:**Software Configuration Management** `DO-178 Bölüm 7` 
 
-### `2.1.8 ` space:`DO-178 Bölüm 8` **Software Quality Assurance** 
+### `2.1.8 ` space:**Software Quality Assurance** `DO-178 Bölüm 8` 
 
-### `2.1.9 ` space:`DO-178 Bölüm 9` **Certification Liaison** 
+### `2.1.9 ` space:**Certification Liaison** `DO-178 Bölüm 9` 
 
-### `2.1.10 ` space:`EASA CM–SWCEH–002 Bölüm 4.5.4` Final Certification Software Review (SOI#4)
+### `2.1.10 ` space:Final Certification Software Review (SOI#4) `EASA CM–SWCEH–002 Bölüm 4.5.4` 
 
 ## 2.2. DO-178 bölüm başlıklarına sol menü içerikleri
 
@@ -176,95 +176,95 @@
 * Index
 * Dashboard (canlı raporlar bu sayfada yer alabilir)
 
-`2.2.2 ` space:**Software Planning**
+`2.2.2 ` space:**Software Planning** `DO-178 Bölüm 4`
 
-> `11.1 ` plan:PSAC
+> plan:PSAC `DO-178 Bölüm 11.1 ` 
 
-> `11.2 ` plan:SDP
+> plan:SDP `DO-178 Bölüm 11.2 ` 
 
-> `11.3 ` plan:SVP
+> plan:SVP `DO-178 Bölüm 11.3 `
 
-> `11.4 ` plan:SCMP
+> plan:SCMP `DO-178 Bölüm 11.4 ` 
 
-> `11.5 ` plan:SQAP
+> plan:SQAP `DO-178 Bölüm 11.5 `
 
-> `11.6 ` standart:SRS
+> standart:SRS `DO-178 Bölüm 11.6 `
 
-> `11.7 ` standart:SDS
+> standart:SDS `DO-178 Bölüm 11.7 ` 
 
-> `11.8 ` standart:SCS
+> standart:SCS `DO-178 Bölüm 11.8 ` 
 
 `2.2.3 ` space:**Software Planning Review (SOI#1)**
 
 ``Önemli EASA CM–SWCEH–002 Bölüm 4.5.1.b Table 4-1` temel alınmıştır``
 
-> liveReport:Plan for Software Aspects of Certification `11.1 `
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Plan for Software Aspects of Certification `DO-178 Bölüm 11.1 `
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:Software Development Plan `11.2 `
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Software Development Plan `DO-178 Bölüm 11.2 `
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:Software Verification Plan `11.3 `
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Software Verification Plan `DO-178 Bölüm 11.3 `
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:Software Configuration Management Plan `11.4 `
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Software Configuration Management Plan `DO-178 Bölüm 11.4 `
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:Software Quality Assurance Plan `11.5 `
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Software Quality Assurance Plan `DO-178 Bölüm 11.5 `
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:Software Requirements, Design, and Code Standards `11.6 `, `11.7 `, `11.8 `
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Software Requirements, Design, and Code Standards `DO-178 Bölüm 11.6 `, `DO-178 Bölüm 11.7 `, `DO-178 Bölüm 11.8 `
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:Tool Qualification Plans, if applicable `12.2 `, `12.2.3.1`
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Tool Qualification Plans, if applicable `DO-178 Bölüm 12.2 `, `DO-178 Bölüm 12.2.3.1`
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
 > liveReport:Supplier Management Plan (may be merged with other planning documents) `EASA CM–SWCEH–002 Bölüm 15.2.2`
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:Software Quality Assurance Records as applied to the planning activities `4.6 `, `11.19 `
-* Responsibles
-* History
-* Statistics
-* Pre-SOI#1 checklist (QA doldurur/görür)
+> liveReport:Software Quality Assurance Records as applied to the planning activities `DO-178 Bölüm 4.6 `, `DO-178 Bölüm 11.19 `
+>* Responsibles
+>* History
+>* Statistics
+>* Pre-SOI#1 checklist (QA doldurur/görür)
 
-`2.2.3 ` space:**Software Development**
+`2.2.3 ` space:**Software Development** `DO-178 Bölüm 5`
 
-`2.2.3.1 ` sub-space:**Software Requirements**
+`2.2.3.1 ` sub-space:**Software Requirements** `DO-178 Bölüm 5.1`
 
-> `11.9 ` document:SRD
+>document:SRD `DO-178 Bölüm 11.9 ` 
 
 >* highLevelRequirement
 
 >* derivedhighLevelRequirement
 
-`2.2.3.2 ` sub-space:**Software Design**
+`2.2.3.2 ` sub-space:**Software Design** `DO-178 Bölüm 5.2`
 
-> `11.10 ` document:SDD
+>document:SDD `DO-178 Bölüm 11.10 `
 
 >* softwareArchitecture
 
@@ -272,16 +272,16 @@
 
 >* derivedLowLevelRequirement
 
-`2.2.3.3 ` sub-space:**Software Coding**
+`2.2.3.3 ` sub-space:**Software Coding** `DO-178 Bölüm 5.3`
 
-> `11.11 ` document:SC
-
-> `11.11 ` document:Software Loading Procedure
+>document:SC `DO-178 Bölüm 11.11 `
 >* sourceCode
+>document:Software Loading Procedure
 
-`2.2.3.4 ` sub-space:**Software Integration**
 
-> `11.11 ` document:EOC
+`2.2.3.4 ` sub-space:**Software Integration** `DO-178 Bölüm 5.4`
+
+>document:EOC `DO-178 Bölüm 11.12 `
 
 >* build
 
@@ -289,72 +289,82 @@
 
 ``Önemli EASA CM–SWCEH–002 Bölüm 4.5.2.b Table 4-2` temel alınmıştır``
 
-> liveReport:Software Requirements, Design, and Code Standards `11.6 `, `11.7 `, `11.8 `
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Software Requirements, Design, and Code Standards `DO-178 Bölüm 11.6 `, `DO-178 Bölüm 11.7 `, `DO-178 Bölüm 11.8 `
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:System Requirements allocated to the software    `2.1.1`, `11.21.2.1`
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:System Requirements allocated to the software    `DO-178 Bölüm 2.1.1`, `11.21.2.1`
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:Source Requirements Data  `11.19`
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Source Requirements Data  `DO-178 Bölüm 11.19`
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:Software Design Description   `11.10`
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Software Design Description   `DO-178 Bölüm 11.10`
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:Source Code and software loading procedure   `11.11`
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Source Code and software loading procedure   `DO-178 Bölüm 11.11`
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:Software Verification Procedures (as applied to ED-12B / DO-178B,(Annex A, Tables A-3 through A-5) `6.3.1`, `6.3.2`, `6.3.3`, `6.3.4`, `11.13`
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Software Verification Procedures (as applied to ED-12B / DO-178B,(Annex A, Tables A-3 through A-5) `DO-178 Bölüm 6.3.1`, `DO-178 Bölüm 6.3.2`, `DO-178 Bölüm 6.3.3`, `DO-178 Bölüm 6.3.4`, `DO-178 Bölüm 11.13`
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:Software Verification Results (as applied to ED-12B / DO-178B,(Annex A, Tables A-3 through A-5) `6.3.1`, `6.3.2`, `6.3.3`, `6.3.4`, `11.14`
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Software Verification Results (as applied to ED-12B / DO-178B,(Annex A, Tables A-3 through A-5) `DO-178 Bölüm 6.3.1`, `DO-178 Bölüm 6.3.2`, `DO-178 Bölüm 6.3.3`, `DO-178 Bölüm 6.3.4`, `DO-178 Bölüm 11.14`
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:Software Life Cycle Environment Configuration Index (development environment aspects) `11.15 `
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Software Life Cycle Environment Configuration Index (development environment aspects) `DO-178 Bölüm 11.15 `
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
 
-> liveReport:Problem Reports  `11.17 `
-* Responsibles
-* History
-* Statistics
+> liveReport:Problem Reports  `DO-178 Bölüm 11.17 `
+>* Responsibles
+>* History
+>* Statistics
 
-> liveReport:Software Configuration Management Records  `11.18 `
-* Responsibles
-* History
-* Statistics
+> liveReport:Software Configuration Management Records  `DO-178 Bölüm 11.18 `
+>* Responsibles
+>* History
+>* Statistics
 
-> liveReport:Software Quality Assurance Records as applied to the planning activities `4.6 `, `11.19 `
-* Responsibles
-* History
-* Statistics
-* Pre-SOI#2 checklist (QA doldurur/görür)
+> liveReport:Software Quality Assurance Records as applied to the planning activities `DO-178 Bölüm 4.6 `, `DO-178 Bölüm 11.19 `
+>* Responsibles
+>* History
+>* Statistics
+>* Pre-SOI#2 checklist (QA doldurur/görür)
 
-> liveReport:Tool Qualification data, if applicable  `12.2.3`
-* Responsibles
-* History
-* Statistics
-* Review checklist (filled)
+> liveReport:Tool Qualification data, if applicable  `DO-178 Bölüm 12.2.3`
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
+
+`2.2.5 ` space:**Software Verification**
+
+>document:SVCP `DO-178 Bölüm 11.13 `
+>* reviewAnalysisProcedure
+>* testCase
+>* TestProcedure
+
+>document:SVR `DO-178 Bölüm 11.14 `
+>* softwareVerificationResults

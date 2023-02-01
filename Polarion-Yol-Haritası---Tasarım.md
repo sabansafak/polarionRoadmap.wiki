@@ -195,20 +195,22 @@
 
 `2.2.3 ` space:Software Planning Review (SOI#1)
 
-> Plan for Software Aspects of Certification* 11.1
+> liveReport:Plan for Software Aspects of Certification* 11.1
 
-> Software Development Plan* 11.2
+> liveReport:Software Development Plan* 11.2
 
-> Software Verification Plan* 11.3
+> liveReport:Software Verification Plan* 11.3
 
-> Software Configuration Management Plan* 11.4
+> liveReport:Software Configuration Management Plan* 11.4
 
-> Software Quality Assurance Plan* 11.5
+> liveReport:Software Quality Assurance Plan* 11.5
 
-> Software Requirements, Design, and Code Standards 11.6, 11.7, 11.8
+> liveReport:Software Requirements, Design, and Code Standards 11.6, 11.7, 11.8
 
-> Tool Qualification Plans, if applicable 12.2, 12.2.3.1
+> liveReport:Tool Qualification Plans, if applicable 12.2, 12.2.3.1
 
-> Supplier Management Plan (may be merged with other planning documents) 15.2.2
+> liveReport:Supplier Management Plan (may be merged with other planning documents) 15.2.2
 
-> Software Quality Assurance Records as applied to the planning activities 4.6, 11.19
+> liveReport:Software Quality Assurance Records as applied to the planning activities 4.6, 11.19
+
+> Pre-SOI#1 checklist (QA doldurur/görür)

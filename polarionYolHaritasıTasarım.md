@@ -176,7 +176,7 @@
 * Index
 * Dashboard (canlı raporlar bu sayfada yer alabilir)
 
-`2.2.2 ` space:Software Planning
+`2.2.2 ` space:**Software Planning**
 
 > `11.1 ` plan:PSAC
 
@@ -194,7 +194,7 @@
 
 > `11.8 ` standart:SCS
 
-`2.2.3 ` space:Software Planning Review (SOI#1)
+`2.2.3 ` space:**Software Planning Review (SOI#1)**
 
 ``Önemli EASA CM–SWCEH–002 Bölüm 4.5.1.b Table 4-1` temel alınmıştır``
 
@@ -252,9 +252,9 @@
 * Statistics
 * Pre-SOI#1 checklist (QA doldurur/görür)
 
-`2.2.3 ` space:Software Development
+`2.2.3 ` space:**Software Development**
 
-`2.2.3.1 ` sub-space:Software Requirements
+`2.2.3.1 ` sub-space:**Software Requirements**
 
 > `11.9 ` document:SRD
 
@@ -262,7 +262,7 @@
 
 >* derivedhighLevelRequirement
 
-`2.2.3.2 ` sub-space:Software Design
+`2.2.3.2 ` sub-space:**Software Design**
 
 > `11.10 ` document:SDD
 
@@ -272,20 +272,20 @@
 
 >* derivedLowLevelRequirement
 
-`2.2.3.3 ` sub-space:Software Coding
+`2.2.3.3 ` sub-space:**Software Coding**
 
 > `11.11 ` document:SC
 
 > `11.11 ` document:Software Loading Procedure
 >* sourceCode
 
-`2.2.3.4 ` sub-space:Software Integration
+`2.2.3.4 ` sub-space:**Software Integration**
 
 > `11.11 ` document:EOC
 
 >* build
 
-`2.2.4 ` space:Software Development Review (SOI#2)
+`2.2.4 ` space:**Software Development Review (SOI#2)**
 
 ``Önemli EASA CM–SWCEH–002 Bölüm 4.5.2.b Table 4-2` temel alınmıştır``
 

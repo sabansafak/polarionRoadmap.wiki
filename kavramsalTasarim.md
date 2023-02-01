@@ -153,7 +153,7 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 
 ### `2.1.3.3 ` sub-space:**Software Coding** `DO-178 Bölüm 5.3`
 
-### `2.1.3.4 ` sub-space:**Software Integration** `DO-178 Bölüm 5.4` 
+### `2.1.3.4 ` sub-space:**Integration** `DO-178 Bölüm 5.4` 
 
 ### `2.1.4 ` space:Software Development Review (SOI#2) `EASA CM–SWCEH–002 Bölüm 4.5.2` 
 
@@ -279,7 +279,7 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 >document:Software Loading Procedure
 
 
-### `2.2.4.4 ` sub-space:**Software Integration** `DO-178 Bölüm 5.4`
+### `2.2.4.4 ` sub-space:**Integration** `DO-178 Bölüm 5.4`
 
 >document:EOC `DO-178 Bölüm 11.12 `
 

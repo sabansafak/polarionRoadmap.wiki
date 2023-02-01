@@ -439,20 +439,31 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 
 `2.2.7 `space:**Software Configuration Management**
 
->document:**Configuration Identification Index **CII `DO-178 Bölüm 7.2.1 `
-
->document:**Baseline Index** BLI `DO-178 Bölüm 7.2.2 `
+>document:**Configuration Identification Index** CII `DO-178 Bölüm 7.2.1 `
 
 >document:SECI `DO-178 Bölüm 11.15 `
 
 >document:SCI `DO-178 Bölüm 11.16 `
 
->liveReport:PR `DO-178 Bölüm 11.16 `
+>liveReport:**Baseline Report** BLR `DO-178 Bölüm 7.2.2 `
+
+>liveReport:PR DO-178 Bölüm 7.2.3 ,``DO-178 Bölüm 11.16 `
 >* Process
 > > * non-complianceWithPlans
 >* Product
 > > * defect
 > > > * outputDeficiency
 > > > * softwareAnomalousBehaviour
+>* Corrective Actions
 
->liveReport:PR `DO-178 Bölüm 11.16 `
+>liveReport:CR `DO-178 Bölüm 7.2.4 `, `DO-178 Bölüm 7.2.5 `
+
+>liveReport:CSAR `DO-178 Bölüm 7.2.6 `
+
+>liveReport:**Archive & Retrieve Index** ARI `DO-178 Bölüm 7.2.7 `
+
+>liveReport:**Build Release Report** BRR `DO-178 Bölüm 7.2.7 `
+
+>liveReport:**Software Load Report** SLR `DO-178 Bölüm 7.4 `
+
+>liveReport:**Environment Control Report** ECR `DO-178 Bölüm 7.5 `

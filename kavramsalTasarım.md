@@ -514,19 +514,19 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 
 `2.2.9 `space:**Certification Liaison** `DO-178 Bölüm 9 `
 
-`2.2.8.1 `sub-space:** Panel ** 
+`2.2.8.1 `sub-space:**Panel** 
 
 > > document:Software Panel Report
 
 > > issue:swPanelIssue
 
-`2.2.8.2 `sub-space:** Workshop ** 
+`2.2.8.2 `sub-space:**Workshop** 
 
 > > document:Software Workshop Report
 
 > > issue:swWorkshopRecommendations
 
-`2.2.8.3 `sub-space:** Authority Communication ** 
+`2.2.8.3 `sub-space:**Authority Communication** 
 
 > > document:Send Log
 > > document:Receive Log

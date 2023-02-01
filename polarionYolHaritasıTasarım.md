@@ -448,9 +448,11 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 >document:SCI `DO-178 Bölüm 11.16 `
 
 >liveReport:PR `DO-178 Bölüm 11.16 `
-> * Process
-> > non-complianceWithPlans
-> > *Product
-> > defect
-> > outputDeficiency
-> > SoftwareAnomalousBehaviour
+>* Process
+> > * non-complianceWithPlans
+>* Product
+> > * defect
+> > > * outputDeficiency
+> > > * softwareAnomalousBehaviour
+
+>liveReport:PR `DO-178 Bölüm 11.16 `

@@ -529,5 +529,55 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 `2.2.8.3 `sub-space:**Authority Communication** 
 
 > > document:Send Log
+
 > > document:Receive Log
+
 > > document:Status Decisions Log
+
+`2.2.8.4 `sub-space:**Software Accomplishment SummaryvSAS** 
+
+> > document:SAS
+
+`2.2.9 ` space:**Final Certification Software Review (SOI#4)**
+
+``Önemli: EASA CM–SWCEH–002 Bölüm 4.5.4.b Table 4-4` temel alınmıştır``
+
+> liveReport:Software Verification Results `DO-178 Bölüm 11.14`
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
+
+> liveReport:Software Life Cycle Environment Configuration Index (test environment) `DO-178 Bölüm 11.15 `
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
+
+> liveReport:Software Configuration Index (test environment) `DO-178 Bölüm 11.16 `
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)
+
+> liveReport:Problem Reports  `DO-178 Bölüm 11.17 `
+>* Responsibles
+>* History
+>* Statistics
+
+> liveReport:Software Configuration Management Records  `DO-178 Bölüm 11.18 `
+>* Responsibles
+>* History
+>* Statistics
+
+> liveReport:Software Quality Assurance Records `DO-178 Bölüm 4.6 `, `DO-178 Bölüm 11.19 `
+>* Responsibles
+>* History
+>* Statistics
+>* Pre-SOI#2 checklist (QA doldurur/görür)
+
+> liveReport: Software Accomplishment Summary `DO-178 Bölüm 11.20`
+>* Responsibles
+>* History
+>* Statistics
+>* Review checklist (filled)

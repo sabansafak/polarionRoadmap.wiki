@@ -441,93 +441,93 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 
 `2.2.7.1 `sub-space:**Indexes** 
 
->document:**Configuration Identification Index** CII `DO-178 Bölüm 7.2.1 `
+> > document:**Configuration Identification Index** CII `DO-178 Bölüm 7.2.1 `
 
->document:SECI `DO-178 Bölüm 11.15 `
+> > document:SECI `DO-178 Bölüm 11.15 `
 
->document:SCI `DO-178 Bölüm 11.16 `
+> > document:SCI `DO-178 Bölüm 11.16 `
 
 `2.2.7.2 `sub-space:**Requests** 
 
 >liveReport:PR DO-178 Bölüm 7.2.3 ,``DO-178 Bölüm 11.16 `
 >* Process
-> > * non-complianceWithPlans
+> > >  * non-complianceWithPlans
 >* Product
 > > * defect
 > > > * outputDeficiency
 > > > * softwareAnomalousBehaviour
 >* Corrective Actions
 
->liveReport:CR `DO-178 Bölüm 7.2.4 `, `DO-178 Bölüm 7.2.5 `
+> liveReport:CR `DO-178 Bölüm 7.2.4 `, `DO-178 Bölüm 7.2.5 `
 
 `2.2.7.3 `sub-space:**Reports** 
 
->liveReport:**Baseline Report** BLR `DO-178 Bölüm 7.2.2 `
+> > liveReport:**Baseline Report** BLR `DO-178 Bölüm 7.2.2 `
 
->liveReport:CSAR `DO-178 Bölüm 7.2.6 `
+> > liveReport:CSAR `DO-178 Bölüm 7.2.6 `
 
->liveReport:**Archive & Retrieve Index** ARI `DO-178 Bölüm 7.2.7 `
+> > liveReport:**Archive & Retrieve Index** ARI `DO-178 Bölüm 7.2.7 `
 
->liveReport:**Build Release Report** BRR `DO-178 Bölüm 7.2.7 `
+> > liveReport:**Build Release Report** BRR `DO-178 Bölüm 7.2.7 `
 
->liveReport:**Software Load Report** SLR `DO-178 Bölüm 7.4 `
+> > liveReport:**Software Load Report** SLR `DO-178 Bölüm 7.4 `
 
->liveReport:**Environment Control Report** ECR `DO-178 Bölüm 7.5 `
+> > liveReport:**Environment Control Report** ECR `DO-178 Bölüm 7.5 `
 
 `2.2.8 `space:**Software Quality Assurance** `DO-178 Bölüm 8 `
 
 `2.2.8.1 `sub-space:**Audits** 
 
->document:Software Audit Report 
+> > document:Software Audit Report 
 
 `2.2.8.2 `sub-space:**Deviations** 
 
->document:Software Deviation Report 
+> > document:Software Deviation Report 
 
 `2.2.8.3 `sub-space:**Minutes of Meetings MOM** 
 
->document:Minutes of Meetings
+> > document:Minutes of Meetings
 
 `2.2.8.4 `sub-space:**Witnessing** 
 
->document:Witnessing Report
+> > document:Witnessing Report
 
 `2.2.8.5 `sub-space:**Quality assurance Action Request QAR** 
 
->liveReport:QAR
+> > liveReport:QAR
 
 `2.2.8.6 `sub-space:**Test Readiness Review TRR** 
 
->document:TRRR
+> > document:TRRR
 
 `2.2.8.7 `sub-space:**Accomplishments** 
 
->liveReport:AR
+> > liveReport:AR
 
 `2.2.8.8 `sub-space:**Transition Approvals** 
 
->liveReport:TAR (Definition of Done)
+> > liveReport:TAR (Definition of Done)
 
 `2.2.8.9 `sub-space:**Conformity** 
 
->document:Software Conformity Report `DO-178 Bölüm 8.3`
+> > document:Software Conformity Report `DO-178 Bölüm 8.3`
 
 `2.2.9 `space:**Certification Liaison** `DO-178 Bölüm 9 `
 
->`2.2.8.1 `sub-space:** Panel ** 
+`2.2.8.1 `sub-space:** Panel ** 
 
-> > document:**Software Panel Report**
+> > document:Software Panel Report
 
->issue:swPanelIssue
+> > issue:swPanelIssue
 
->`2.2.8.2 `sub-space:** Workshop ** 
+`2.2.8.2 `sub-space:** Workshop ** 
 
-> > document:**Software workshop Report**
+> > document:Software Workshop Report
 
->issue:swWorkshopRecommendations
+> > issue:swWorkshopRecommendations
 
->`2.2.8.3 `sub-space:** Authority Communication ** 
+`2.2.8.3 `sub-space:** Authority Communication ** 
 
-> > document:**Send Log**
-> > document:**Receive Log**
-> > document:**Status Decisions Log**
+> > document:Send Log
+> > document:Receive Log
+> > document:Status Decisions Log

@@ -438,6 +438,9 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 >* Review checklist (filled)
 
 `2.2.7 `space:**Software Configuration Management**
+
 >document:SECI `DO-178 Bölüm 11.15 `
+
 >document:SCI `DO-178 Bölüm 11.16 `
+
 >documentPR `DO-178 Bölüm 11.16 `

@@ -7,7 +7,7 @@
 
 ### `1.3. `Aviyonik sistem proje grubu (MKU, EGUS)
 
-### `1.4. `Aviyonik bileşen proje grubu (yazılım / donanım)
+### `1.4. `Aviyonik bileşen proje grubu (SW / HW)
 
 ### `1.5. `Aviyonik bileşen kabul stratejisi proje grubu ( Sertifikasyon / Kalifikasyon / Uyum Beyanı)
 #

@@ -51,12 +51,12 @@
 ``Ek standartlar olursa eklenebilir``
 
 ***
-	``WorkItem=highLevelRequirement, derivedRequirement``
+	``WorkItem=highLevelRequirement, derivedHighLevelRequirement``
 
 `11.9 ` Software Requirements Data
 
 ***
-	``WorkItem=softwareArchitecture, lowLevelRequirement, derivedRequirement``
+	``WorkItem=softwareArchitecture, lowLevelRequirement, derivedLowLevelRequirement``
 
 `11.10 ` Design Description
 
@@ -90,7 +90,7 @@
 
 `11.19 ` Software Quality Assurance Records
 
-`11.19.1 `Indepedence report 
+`11.19.1 `Independence report 
 ***
 	``WorkItem=softwareAccomplishmentSummary``
 
@@ -109,26 +109,27 @@
 
 `11.21.2.1 `systemRequirements <> highLevelRequirement
 
-`11.21.2.2 `highLevelRequirement <> softwareArchitecture, lowLevelRequirement
+`11.21.2.2 `highLevelRequirement, derivedHighLevelRequirement <> softwareArchitecture, lowLevelRequirement
 
-`11.21.2.3 `softwareArchitecture, lowLevelRequirement, derivedRequirement <> sourceCode
+`11.21.2.3 `softwareArchitecture, lowLevelRequirement, derivedLowLevelRequirement <> sourceCode
 
 `11.21.3 ` _Code Trace data_
 
-`11.21.3.1 `highLevelRequirement <> sourceCode
+`11.21.3.1 `highLevelRequirement, derivedHighLevelRequirement <> sourceCode
 
 `11.21.4 ` _Test Case Trace Data_
 
-`11.21.4.1 ` highLevelRequirement <> testCase
+`11.21.4.1 ` highLevelRequirement, derivedHighLevelRequirement <> testCase
 
-`11.21.4.2 ` softwareArchitecture, lowLevelRequirement, derivedRequirement<> testCase
+`11.21.4.2 ` softwareArchitecture, lowLevelRequirement, derivedLowLevelRequirement<> testCase
 
 `11.21.4.3 ` testCase <> testProcedure
 
 `11.21.5 ` _Test Results Trace Data_
 
-`11.21.5.1 `softwareArchitecture, lowLevelRequirement, derivedRequirement <> testRunResults
+`11.21.5.1 ` highLevelRequirement, derivedHighLevelRequirement <> testRunResults
 
+`11.21.5.2 `softwareArchitecture, lowLevelRequirement, derivedRequirement <> testRunResults
 ***
 
 `11.22 ` Parameter Data Item File
@@ -248,3 +249,7 @@
 * History
 * Statistics
 * Pre-SOI#1 checklist (QA doldurur/görür)
+
+`2.2.3 ` space:Software Development
+
+> plan:PSAC

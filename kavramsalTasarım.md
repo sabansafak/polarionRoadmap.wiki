@@ -534,7 +534,7 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 
 > > document:Status Decisions Log
 
-### `2.2.10.4 `sub-space:**Software Accomplishment SummaryvSAS** 
+### `2.2.10.4 `sub-space:**Software Accomplishment Summary SAS** 
 
 > > document:SAS
 

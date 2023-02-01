@@ -157,7 +157,7 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 
 ### `2.1.4 ` space:Software Development Review (SOI#2) `EASA CM–SWCEH–002 Bölüm 4.5.2` 
 
-### `2.1.5 ` space:**Software Verification** `DO-178 Bölüm 5` 
+### `2.1.5 ` space:**Software Verification** `DO-178 Bölüm 6` 
 
 ### `2.1.6 ` space:Software Verification Review (SOI#3) `EASA CM–SWCEH–002 Bölüm 4.5.3`
 
@@ -439,13 +439,15 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 
 `2.2.7 `space:**Software Configuration Management** `DO-178 Bölüm 7 `
 
+`2.2.7.1 `sub-space:**Indexes** 
+
 >document:**Configuration Identification Index** CII `DO-178 Bölüm 7.2.1 `
 
 >document:SECI `DO-178 Bölüm 11.15 `
 
 >document:SCI `DO-178 Bölüm 11.16 `
 
->liveReport:**Baseline Report** BLR `DO-178 Bölüm 7.2.2 `
+`2.2.7.2 `sub-space:**Requests** 
 
 >liveReport:PR DO-178 Bölüm 7.2.3 ,``DO-178 Bölüm 11.16 `
 >* Process
@@ -458,6 +460,10 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 
 >liveReport:CR `DO-178 Bölüm 7.2.4 `, `DO-178 Bölüm 7.2.5 `
 
+`2.2.7.3 `sub-space:**Reports** 
+
+>liveReport:**Baseline Report** BLR `DO-178 Bölüm 7.2.2 `
+
 >liveReport:CSAR `DO-178 Bölüm 7.2.6 `
 
 >liveReport:**Archive & Retrieve Index** ARI `DO-178 Bölüm 7.2.7 `
@@ -467,3 +473,41 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 >liveReport:**Software Load Report** SLR `DO-178 Bölüm 7.4 `
 
 >liveReport:**Environment Control Report** ECR `DO-178 Bölüm 7.5 `
+
+`2.2.8 `space:**Software Quality Assurance** `DO-178 Bölüm 8 `
+
+`2.2.8.1 `sub-space:**Audits** 
+
+>document:Software Audit Report 
+
+`2.2.8.2 `sub-space:**Deviations** 
+
+>document:Software Deviation Report 
+
+`2.2.8.3 `sub-space:**Minutes of Meetings MOM** 
+
+>document:Minutes of Meetings
+
+`2.2.8.4 `sub-space:**Witnessing** 
+
+>document:Witnessing Report
+
+`2.2.8.5 `sub-space:**Quality assurance Action Request QAR** 
+
+>liveReport:QAR
+
+`2.2.8.6 `sub-space:**Test Readiness Review TRR** 
+
+>document:TRRR
+
+`2.2.8.7 `sub-space:**Accomplishments** 
+
+>liveReport:AR
+
+`2.2.8.8 `sub-space:**Transition Approvals** 
+
+>liveReport:TAR (Definition of Done)
+
+`2.2.8.9 `sub-space:**Conformity** 
+
+>document:Software Conformity Report `DO-178 Bölüm 8.3`

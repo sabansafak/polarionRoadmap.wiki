@@ -5,11 +5,11 @@
 
 ### `1.2. `Proje kodu alt proje grubu (TS1400,PD222)
 
-### `1.3. `Alt sistem proje grubu (MKU, EGUS)
+### `1.3. `Aviyonik sistem proje grubu (MKU, EGUS)
 
-### `1.4. `Alt bileşen proje grubu (yazılım / donanım)
+### `1.4. `Aviyonik bileşen proje grubu (yazılım / donanım)
 
-### `1.5. `Alt bileşen kabul stratejisi proje grubu ( Sertifikasyon / Kalifikasyon / Uyum Beyanı)
+### `1.5. `Aviyonik bileşen kabul stratejisi proje grubu ( Sertifikasyon / Kalifikasyon / Uyum Beyanı)
 #
 ## 2. Sertifikasyon proje kabini 
 

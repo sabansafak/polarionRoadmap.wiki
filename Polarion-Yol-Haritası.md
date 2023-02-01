@@ -1,13 +1,15 @@
 
 ## 1. Proje hiyerarşisi 
  
-### `1.1. `Çatı proje grubu (PM & TS & TF)
+### `1.1. `Çatı ürün ailesi (PM & TS & TF)
 
-### `1.2. `Proje kodu alt proje grubu (TS1400,PD222)
+### `1.2. `Proje kodu, proje grubu (TS1400,PD222)
 
-### `1.3. `Aviyonik sistem proje grubu (MKU, EGUS)
+### `1.2. `Proje kodu, aviyonik proje grubu (SMKS,EGUS)
 
-### `1.4. `Aviyonik bileşen proje grubu (SW / HW)
+### `1.3. `Aviyonik sistem proje grubu (Control Unit, Electric Machinery, Support, Test, )
+
+### `1.4. `Aviyonik bileşen(item) proje grubu (SW / HW / Sensor / Mechanic / Harness)
 
 ### `1.5. `Aviyonik bileşen kabul stratejisi proje grubu ( Sertifikasyon / Kalifikasyon / Uyum Beyanı)
 #

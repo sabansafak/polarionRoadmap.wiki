@@ -429,7 +429,7 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 >* Responsibles
 >* History
 >* Statistics
->* Pre-SOI#2 checklist (QA doldurur/görür)
+>* Pre-SOI#4 checklist (QA doldurur/görür)
 
 > liveReport:Tool Qualification data, if applicable  `DO-178 Bölüm 12.2.3`
 >* Responsibles

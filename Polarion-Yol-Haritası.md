@@ -1,5 +1,5 @@
 
-## 1. Proje hiyerarşisi oluşturulmalı
+## 1. Proje hiyerarşisi 
  
 `1.1. `Çatı proje grubu (PM & TS & TF)
 
@@ -11,7 +11,7 @@
 
 `1.5. `Alt bileşen kabul stratejisi proje grubu ( Sertifikasyon / Kalifikasyon / Uyum Beyanı)
 #
-## 2. Sertifikasyon proje container oluşturulmalı
+## 2. Sertifikasyon proje kabini 
 
 ``Önemli DO178 kolaylığı sağlamak ilk hedef önerilir, kullanımı teşvik edecektir.``
 
@@ -133,7 +133,7 @@
 
 ***
 
-## 3. DO178 bölüm başlıklarına göre sol menu grupları oluşturulmalı 
+## 3. DO178 bölüm başlıklarına göre sol menu grupları
 
 ``Önemli DO178 akış sırasına göre, aşaması gelmemiş bölümlerin prod. ortamında disable/hidden olması değerlendirilebilir.)``
 
@@ -164,7 +164,7 @@
 
 `3.9 ` space:`DO-178 Bölüm 9` **Certification Liaison** 
 
-## 4. DO-178 bölüm başlıklarına sol menü içerikleri oluşturulmalı
+## 4. DO-178 bölüm başlıklarına sol menü içerikleri
 
 `4.1 ` Genel olarak her menu grubu ana ekranı 
 * Anasayfa ( Sürecin Input / process / review / output tanımları)

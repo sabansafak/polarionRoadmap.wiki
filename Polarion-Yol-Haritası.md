@@ -137,32 +137,32 @@
 
 ``Önemli DO178 akış sırasına göre, aşaması gelmemiş bölümlerin prod. ortamında disable/hidden olması değerlendirilebilir.)``
 
-`3.1 ` space:`DO-178 Bölüm 4` **Software Planning** 
+### `3.1 ` space:`DO-178 Bölüm 4` **Software Planning** 
 ``Önemli  Polarionda V model planning ile farklıdır.``
 
-`3.2 ` space:SOI#1 or Planning Review ``
+### `3.2 ` space:SOI#1 or Planning Review ``
 
-`3.3 ` space:`DO-178 Bölüm 5` **Software Development** 
+### `3.3 ` space:`DO-178 Bölüm 5` **Software Development** 
 
-`3.3.1 ` sub-space:`DO-178 Bölüm 5.1` **Software Requirements** 
+### `3.3.1 ` sub-space:`DO-178 Bölüm 5.1` **Software Requirements** 
 
-`3.3.2 ` sub-space:`DO-178 Bölüm 5.2` **Software Design** 
+### `3.3.2 ` sub-space:`DO-178 Bölüm 5.2` **Software Design** 
 
-`3.3.3 ` sub-space:`DO-178 Bölüm 5.3` **Software Coding** 
+### `3.3.3 ` sub-space:`DO-178 Bölüm 5.3` **Software Coding** 
 
-`3.3.4 ` sub-space:`DO-178 Bölüm 5.4` **Software Integration** 
+### `3.3.4 ` sub-space:`DO-178 Bölüm 5.4` **Software Integration** 
 
-`3.4 ` space:SOI#2 or Development Review ``
+### `3.4 ` space:SOI#2 or Development Review ``
 
-`3.5 ` space:`DO-178 Bölüm 5` **Software Verification** 
+### `3.5 ` space:`DO-178 Bölüm 5` **Software Verification** 
 
-`3.6 ` space:SOI#3 or Verification Review ``
+### `3.6 ` space:SOI#3 or Verification Review ``
 
-`3.7 ` space:`DO-178 Bölüm 7` **Software Configuration Management** 
+### `3.7 ` space:`DO-178 Bölüm 7` **Software Configuration Management** 
 
-`3.8 ` space:`DO-178 Bölüm 8` **Software Quality Assurance** 
+### `3.8 ` space:`DO-178 Bölüm 8` **Software Quality Assurance** 
 
-`3.9 ` space:`DO-178 Bölüm 9` **Certification Liaison** 
+### `3.9 ` space:`DO-178 Bölüm 9` **Certification Liaison** 
 
 ## 2.2. DO-178 bölüm başlıklarına sol menü içerikleri
 

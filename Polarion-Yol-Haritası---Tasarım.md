@@ -177,40 +177,74 @@
 
 `2.2.2 ` space:Software Planning
 
-*plan:PSAC
+> plan:PSAC
 
-*plan:SDP
+> plan:SDP
 
-*plan:SVP
+> plan:SVP
 
-*plan:SCMP
+> plan:SCMP
 
-*plan:SQAP
+> plan:SQAP
 
-*standart:SRS
+> standart:SRS
 
-*standart:SDS
+> standart:SDS
 
-*standart:SCS
+> standart:SCS
 
 `2.2.3 ` space:Software Planning Review (SOI#1)
 
 > liveReport:Plan for Software Aspects of Certification* 11.1
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
 
 > liveReport:Software Development Plan* 11.2
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
 
 > liveReport:Software Verification Plan* 11.3
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
 
 > liveReport:Software Configuration Management Plan* 11.4
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
 
 > liveReport:Software Quality Assurance Plan* 11.5
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
 
 > liveReport:Software Requirements, Design, and Code Standards 11.6, 11.7, 11.8
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
 
 > liveReport:Tool Qualification Plans, if applicable 12.2, 12.2.3.1
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
 
 > liveReport:Supplier Management Plan (may be merged with other planning documents) 15.2.2
+* Responsibles
+* History
+* Statistics
+* Review checklist (filled)
 
 > liveReport:Software Quality Assurance Records as applied to the planning activities 4.6, 11.19
-
-> Pre-SOI#1 checklist (QA doldurur/görür)
+* Responsibles
+* History
+* Statistics
+* Pre-SOI#1 checklist (QA doldurur/görür)

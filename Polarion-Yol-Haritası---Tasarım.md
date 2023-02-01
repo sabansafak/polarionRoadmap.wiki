@@ -25,7 +25,7 @@
 
 ***
 
-	``WorkItem=Plan``
+	``WorkItem=plan``
 
 `11.1 `  Plan for Software Aspects of Certification
 
@@ -40,7 +40,7 @@
 ``Ek planlar olursa eklenebilir``
 
 ***
-	``WorkItem=Standart``
+	``WorkItem=standart``
 
 `11.6 ` Software Requirement Standard
 
@@ -175,4 +175,40 @@
 * Index
 * Dashboard (canlı raporlar bu sayfada yer alabilir)
 
+`2.2.2 ` space:Software Planning
 
+*plan:PSAC
+
+*plan:SDP
+
+*plan:SVP
+
+*plan:SCMP
+
+*plan:SQAP
+
+*standart:SRS
+
+*standart:SDS
+
+*standart:SCS
+
+`2.2.3 ` space:Software Planning Review (SOI#1)
+
+> Plan for Software Aspects of Certification* 11.1
+
+> Software Development Plan* 11.2
+
+> Software Verification Plan* 11.3
+
+> Software Configuration Management Plan* 11.4
+
+> Software Quality Assurance Plan* 11.5
+
+> Software Requirements, Design, and Code Standards 11.6, 11.7, 11.8
+
+> Tool Qualification Plans, if applicable 12.2, 12.2.3.1
+
+> Supplier Management Plan (may be merged with other planning documents) 15.2.2
+
+> Software Quality Assurance Records as applied to the planning activities 4.6, 11.19

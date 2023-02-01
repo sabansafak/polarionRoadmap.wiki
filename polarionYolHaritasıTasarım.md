@@ -439,8 +439,18 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 
 `2.2.7 `space:**Software Configuration Management**
 
+>document:**Configuration Identification Index **CII `DO-178 Bölüm 7.2.1 `
+
+>document:**Baseline Index** BLI `DO-178 Bölüm 7.2.2 `
+
 >document:SECI `DO-178 Bölüm 11.15 `
 
 >document:SCI `DO-178 Bölüm 11.16 `
 
->documentPR `DO-178 Bölüm 11.16 `
+>liveReport:PR `DO-178 Bölüm 11.16 `
+> * Process
+> > non-complianceWithPlans
+> > *Product
+> > defect
+> > outputDeficiency
+> > SoftwareAnomalousBehaviour

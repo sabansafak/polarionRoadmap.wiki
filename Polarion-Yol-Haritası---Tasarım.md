@@ -1,9 +1,9 @@
 
 ## 1. Proje hiyerarşisi 
  
-### `1.1. `Çatı ürün ailesi (PM & TS & TF)
+### `1.1. `Çatı ürün ailesi (TS & TF & PM)
 
-### `1.2. `Proje kodu, proje grubu (TS1400,PD222)
+### `1.2. `Proje kodu, proje grubu (TS1400,TF6000, PD222)
 
 ### `1.2. `Proje kodu, aviyonik proje grubu (SMKS,EGUS)
 
@@ -13,7 +13,7 @@
 
 ### `1.5. `Aviyonik bileşen kabul stratejisi proje grubu ( Sertifikasyon / Kalifikasyon / Uyum Beyanı)
 #
-## 2. Sertifikasyon proje kabini 
+## 2. Sertifikasyon proje kabini (örn: TS/TS1400/SMKS/CU/SW/CERT)
 
 ``Önemli DO178 kolaylığı sağlamak ilk hedef önerilir, kullanımı teşvik edecektir.``
 

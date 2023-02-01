@@ -133,7 +133,7 @@
 
 ***
 
-## 3. DO178 bölüm başlıklarına göre sol menu grupları
+## 2.1. DO178 bölüm başlıklarına göre sol menu grupları
 
 ``Önemli DO178 akış sırasına göre, aşaması gelmemiş bölümlerin prod. ortamında disable/hidden olması değerlendirilebilir.)``
 
@@ -164,7 +164,7 @@
 
 `3.9 ` space:`DO-178 Bölüm 9` **Certification Liaison** 
 
-## 4. DO-178 bölüm başlıklarına sol menü içerikleri
+## 2.2. DO-178 bölüm başlıklarına sol menü içerikleri
 
 `4.1 ` Genel olarak her menu grubu ana ekranı 
 * Anasayfa ( Sürecin Input / process / review / output tanımları)

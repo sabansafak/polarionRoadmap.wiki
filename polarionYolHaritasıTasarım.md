@@ -157,7 +157,7 @@
 
 ### `2.1.4 ` space:Software Development Review (SOI#2) `EASA CM–SWCEH–002 Bölüm 4.5.2` 
 
-### `2.1.5 ` space:`DO-178 Bölüm 5` **Software Verification** 
+### `2.1.5 ` space:**Software Verification** `DO-178 Bölüm 5` 
 
 ### `2.1.6 ` space:Software Verification Review (SOI#3) `EASA CM–SWCEH–002 Bölüm 4.5.3`
 
@@ -436,3 +436,5 @@
 >* History
 >* Statistics
 >* Review checklist (filled)
+
+`2.2.7 `space:**Software Configuration Management** `DO-178 Bölüm 7`

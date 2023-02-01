@@ -342,7 +342,7 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 >* History
 >* Statistics
 
-> liveReport:Software Configuration Management Records  `DO-178 Bölüm 11.18 `
+> liveReport:Software Configuration Management Records  `DO-178 Bölüm 7 ``DO-178 Bölüm 11.18 `
 >* Responsibles
 >* History
 >* Statistics
@@ -359,7 +359,7 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 >* Statistics
 >* Review checklist (filled)
 
-`2.2.5 ` space:**Software Verification**
+`2.2.5 ` space:**Software Verification** `DO-178 Bölüm 6 `
 
 >document:SVCP `DO-178 Bölüm 11.13 `
 >* reviewAnalysisProcedure
@@ -437,7 +437,7 @@ Parameter Data Item File (PDIF) `DO-178 Bölüm 11.22 `
 >* Statistics
 >* Review checklist (filled)
 
-`2.2.7 `space:**Software Configuration Management**
+`2.2.7 `space:**Software Configuration Management** `DO-178 Bölüm 7 `
 
 >document:**Configuration Identification Index** CII `DO-178 Bölüm 7.2.1 `
 

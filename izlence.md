@@ -1,0 +1,1 @@
+![İzlenebilirlik ilişkileri](https://github.com/sabansafak/polarionRoadmap/blob/main/figures/fullTrace.png)

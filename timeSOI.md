@@ -1,0 +1,1 @@
+![SOI mevsimleri](https://github.com/sabansafak/polarionRoadmap/blob/main/figures/timeSOI.png)

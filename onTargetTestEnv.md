@@ -1,0 +1,8 @@
+## Hedef Doğrulama Ortamları
+Bir proje sırasında, nihai uçuş sistemini az çok temsil eden bir dizi hedef üzerinde test ortamı mevcut olabilir. Pek çok ortam türü mevcut olsa ve farklı DO-178C başvuru sahipleri tarafından farklı adlar verilmiş olsa da, bazı örnek ortamları Prototip A-C ortamları olarak açıklanır:
+## • Prototip A (mavi etiket)
+Prototip A ortamı, son sistem olarak aynı veya benzer bir CPU ve hedef derleyici kullanan bir geliştirme kartı olabilir. Tipik olarak, bu ortamlarda hata ayıklama ve test etmeye yardımcı olacak ve nihai hedefte var olacak bazı cihazların test edilmesini sağlayan başka cihazlar bulunur.
+## • Prototip B (kırmızı Etiket, açık kutu)
+Prototip B ortamı son sisteme çok benzer olabilir, örn. amaçlanan RTOS, BSP ve cihazlar dahil, ancak hala geliştirme aşamasındadır. Bu ortamlardaki donanım, test ve hata ayıklamayı desteklemek için nihai uçuş sistemine yönelik olana kıyasla değiştirilebilir. Örneğin, Model B ortamı, test etme ve hata ayıklama amaçları için GPIO pimlerini veya hata ayıklayıcı başlıklarını açığa çıkaran ek donanıma sahip olabilir. Nihai sistemdeki tüm cihazlar tipik olarak kullanılabilir olacaktır.
+## • Prototip C (siyah etiket, kapalı kutu)
+Prototip C ortamı, son kartın kendisi olacaktır. Bu kart, hata ayıklamayı desteklemek için sınırlı veya hiç bağlantıya sahip olmayabilir. Tipik olarak, kredi almak amaçlı çalıştırma için tüm testler Prototip C ortamında gerçekleştirilir, ancak bu testin maliyeti nedeniyle, bu yalnızca sistemin çalıştığı ve testlerin tamamlandığı bilindikten sonra yapılır. (önceki test ortamlarını kullanarak test ettikten sonra).
